@@ -1,0 +1,637 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+    body {
+        font-family          : Arial, sans-serif;
+        font-size            : 12px;
+        margin               : 40px;
+        color                : #000000;
+        line-height          : 1.8;
+        width                : 750px;
+    }
+    h1 {
+        font-size            : 18px;
+        color                : white;
+        background-color     : #1a1a2e;
+        padding              : 12px;
+        border-radius        : 5px;
+        margin-top           : 20px;
+        margin-bottom        : 10px;
+    }
+    h2 {
+        font-size            : 16px;
+        color                : white;
+        background-color     : #16213e;
+        padding              : 10px;
+        border-radius        : 5px;
+        margin-top           : 18px;
+        margin-bottom        : 8px;
+    }
+    h3 {
+        font-size            : 13px;
+        color                : white;
+        background-color     : #0f3460;
+        padding              : 8px;
+        border-radius        : 4px;
+        margin-top           : 15px;
+        margin-bottom        : 6px;
+    }
+    h4 {
+        font-size            : 12px;
+        color                : white;
+        background-color     : #533483;
+        padding              : 6px;
+        border-radius        : 4px;
+        margin-top           : 12px;
+        margin-bottom        : 5px;
+    }
+    p {
+        font-size            : 12px;
+        margin               : 8px 0;
+        line-height          : 1.8;
+    }
+    ul, ol {
+        font-size            : 12px;
+        margin               : 8px 0;
+        padding-left         : 25px;
+        line-height          : 1.8;
+    }
+    li {
+        margin               : 2.5px 0;
+        font-size            : 12px;
+    }
+    table {
+        width                : 100%;
+        border-collapse      : collapse;
+        margin               : 15px 0;
+        font-size            : 12px;
+    }
+    th {
+        background-color     : #1a1a2e;
+        color                : white;
+        padding              : 8px;
+        text-align           : left;
+        border               : 1px solid #ddd;
+        font-size            : 12px;
+    }
+    td {
+        padding              : 7px;
+        border               : 1px solid #ddd;
+        vertical-align       : top;
+        font-size            : 12px;
+    }
+    tr:nth-child(even) {
+        background-color     : #f2f2f2;
+    }
+    tr:nth-child(odd) {
+        background-color     : #ffffff;
+    }
+    blockquote {
+        background-color     : #fff3cd;
+        border-left          : 6px solid #ffc107;
+        padding              : 10px 15px;
+        margin               : 10px 0;
+        font-size            : 12px;
+        line-height          : 1.8;
+    }
+    code {
+        background-color     : #f4f4f4;
+        padding              : 2px 6px;
+        border-radius        : 3px;
+        font-size            : 12px;
+        font-family          : Courier New, monospace;
+    }
+    pre {
+        background-color     : #f4f4f4;
+        padding              : 12px;
+        border-radius        : 5px;
+        font-size            : 11px;
+        overflow-x           : auto;
+        line-height          : 1.6;
+    }
+    hr {
+        border               : 1px solid #cccccc;
+        margin               : 20px 0;
+    }
+    strong {
+        font-weight          : bold;
+        color                : #1a1a2e;
+    }
+    em {
+        color                : #444444;
+    }
+</style>
+</head>
+<body>
+<h1>Practice 1: DNA Extraction — Complete Protocol</h1>
+
+<hr />
+
+<h2>Overview</h2>
+
+<p><em>Cells will be harvested and resuspended in PBS buffer.</em>
+<em>Prior to extraction a cell lysis step using lysozyme and Proteinase K will be carried out.</em>
+<em>Extractions will be done using specific commercial DNA extraction kits following manufacturers' instructions.</em>
+<em>Extracted DNA will be quantified and visualized in gel electrophoresis.</em></p>
+
+<hr />
+
+<h2>Strains Used</h2>
+
+<p><strong>Bacteria:</strong>
+<em>Escherichia coli, Staphylococcus aureus, Chromobacterium violaceum, Vibrio natrigens</em>
+→ <strong>NZYtech kit</strong> — standard protocol with prior lysozyme/Proteinase K treatment</p>
+
+<p><strong>Microalgae:</strong>
+<em>Scenedesmus (Tetradesmus) obliquus, Tetraselmis suecica</em>
+→ <strong>Zymo kit</strong> — standard protocol with prior lysozyme/Proteinase K treatment</p>
+
+<hr />
+
+<h2>PART A — Steps Common to Both Kits</h2>
+
+<hr />
+
+<h3>A.1 — Harvesting and Resuspension of Cells</h3>
+
+<ul>
+<li>Take <strong>1 mL</strong> of cell culture and transfer into a sterile Eppendorf tube
+<ul>
+<li>Centrifuge <strong>5 min at 10–13 krpm</strong></li>
+<li><code>🔶 Resuspend in 150 µL 1x PBS</code></li>
+</ul></li>
+</ul>
+
+<hr />
+
+<h3>A.2 — Pretreatment <em>(All 6 tubes)</em></h3>
+
+<blockquote>
+  <p>⚠️ <strong>This pretreatment is performed on ALL 6 tubes before using any kit.</strong></p>
+</blockquote>
+
+<ul>
+<li><code>🔶 Add 6 µL of 25 mg/mL Lysozyme</code> and incubate <strong>10 min at 37 °C</strong></li>
+<li><code>🔶 Then add 8 µL of 20 mg/mL Proteinase K</code> and incubate <strong>10 min at 60 °C</strong></li>
+</ul>
+
+<hr />
+
+<h3>A.3 — Order of Extractions</h3>
+
+<blockquote>
+  <p>⚠️ <strong>First complete ALL bacterial extractions (NZYtech kit), THEN start the microalgae extractions (Zymo kit).</strong></p>
+</blockquote>
+
+<hr />
+
+<hr />
+
+<h2>PART B — NZYtech Kit (Bacteria)</h2>
+
+<h3><em>NZY Bacterial &amp; Viral RNA/DNA Isolation Kit — MB49001</em></h3>
+
+<hr />
+
+<h3>B.1 — Kit Components</h3>
+
+<table>
+<thead>
+<tr>
+  <th>Component</th>
+  <th>MB49001 (50 columns)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Buffer NBVL</td>
+  <td>20 mL</td>
+</tr>
+<tr>
+  <td>Buffer NBV</td>
+  <td>12.5 mL</td>
+</tr>
+<tr>
+  <td>Buffer NBVW (concentrate)</td>
+  <td>10 mL</td>
+</tr>
+<tr>
+  <td>RNase-free Water</td>
+  <td>7 mL</td>
+</tr>
+<tr>
+  <td>NZYSpin Bacterial/Viral Columns</td>
+  <td>50</td>
+</tr>
+<tr>
+  <td>Collection tubes (2 mL)</td>
+  <td>50</td>
+</tr>
+</tbody>
+</table>
+
+<p><strong>Additional reagents required (not provided):</strong>
+- 96–100% ethanol
+- 1.5 mL microcentrifuge tubes and disposable tips
+- Centrifuge for 1.5 mL microcentrifuge tubes
+- Vortex</p>
+
+<hr />
+
+<h3>B.2 — Recommendations Before Starting</h3>
+
+<ul>
+<li>Buffer NBVL and NBV contain <strong>guanidine thiocyanate</strong> and <strong>hydrochloride</strong>, respectively. <strong>Wear gloves and goggles</strong> when using this kit.</li>
+<li>Nucleic acid isolation can be performed at <strong>room temperature</strong>. Particular care should be taken with isolated RNA since it is highly sensitive to degradation by trace contaminations of RNases. Develop efficient laboratory practices during the whole purification process to avoid contaminating the sample with RNases.</li>
+<li><code>🔶 Always wear gloves during nucleic acid preparation and change gloves frequently.</code></li>
+<li><code>🔶 Use RNase-free plasticware and reagents.</code></li>
+<li>To ensure DNA/RNA stability, store pure DNA at <strong>-20 °C</strong> for short-term and RNA at <strong>-70 °C</strong> for long-term.</li>
+</ul>
+
+<hr />
+
+<h3>B.3 — Procedures Before Starting</h3>
+
+<h4>Reagents Preparation</h4>
+
+<ul>
+<li><code>🔶 Buffer NBVW: add 40 mL of 96–100% ethanol to the bottle.</code> <em>(Do this before starting if not already done)</em></li>
+<li><code>🔶 Consider pre-warming the RNase-free Water to 65–70 °C.</code></li>
+</ul>
+
+<hr />
+
+<h3>B.4 — Standard Protocol</h3>
+
+<h4>Step 1 — Sample Preparation</h4>
+
+<blockquote>
+  <p><em>After pretreatment (lysozyme + Proteinase K), proceed as follows:</em></p>
+</blockquote>
+
+<p><code>🔶 Perform lysis step: 10 min at 65 °C</code> <em>(as specified in the practice protocol — for difficult-to-lyse bacteria)</em></p>
+
+<p>Proceed with <strong>100–200 µL</strong> of the processed sample for each extraction. If larger volumes are necessary, proportionally increase the amount of lysis buffer and ethanol accordingly before loading onto the silica column.</p>
+
+<blockquote>
+  <p><strong>Note:</strong> The volumes of Buffers NBV and NBVW used during the silica column wash steps do <strong>not</strong> need to be adjusted.</p>
+</blockquote>
+
+<hr />
+
+<h4>Step 2 — Removal of RNA <em>(Optional)</em></h4>
+
+<p>If RNA-free DNA is required, add <strong>10 µL of RNase A (40 mg/mL)</strong> solution <em>(not included, available as MB18701 — NZY RNAse A, 100 mg)</em> to each sample. Mix and incubate for <strong>5 min at room temperature</strong>.</p>
+
+<hr />
+
+<h4>Step 3 — Lysis of Sample</h4>
+
+<p><code>🔶 Add 350 µL of Buffer NBVL</code> to the processed sample. <strong>Vortex vigorously</strong> and incubate for <strong>10 min at room temperature (15–25 °C)</strong>.</p>
+
+<blockquote>
+  <p><em><strong>Notes:</strong></em>
+  <em>If the lysate is too viscous, pass it through a needle fitted to a syringe to decrease the viscosity.</em>
+  <em>Difficult-to-lyse samples can be incubated for 15–20 minutes in a water bath at 65 °C.</em></p>
+</blockquote>
+
+<hr />
+
+<h4>Step 4 — Addition of Ethanol</h4>
+
+<p><code>🔶 Add 350 µL of absolute ethanol (96–100%)</code> and <strong>mix immediately</strong> by pipetting up and down or by vortexing. <strong>Do not centrifuge the sample at this stage.</strong></p>
+
+<blockquote>
+  <p><em><strong>Note:</strong> To ensure efficient binding, the sample must be mixed thoroughly with the ethanol to yield a homogeneous solution.</em></p>
+</blockquote>
+
+<hr />
+
+<h4>Step 5 — DNA Binding</h4>
+
+<p><code>🔶 Carefully transfer up to 700 µL</code> of the ethanol-treated sample into an <strong>NZYSpin Bacterial/Viral column</strong> set in a <strong>2 mL collection tube</strong>. Centrifuge at <strong>8,000 x g for 1 minute</strong>. <strong>Discard the flow-through</strong> and return the column to the same collection tube.</p>
+
+<blockquote>
+  <p><em><strong>Note:</strong> When handling infectious materials, it is advisable to use a fresh 2 mL collection tube after each centrifugation step.</em></p>
+</blockquote>
+
+<p><code>🔶 If the total volume of the lysed sample exceeds 700 µL, repeat the previous step until all the lysate has been processed through the column.</code></p>
+
+<hr />
+
+<h4>Step 6 — Wash Silica Membrane</h4>
+
+<ol>
+<li><p>Add <strong>200 µL of Buffer NBV</strong> to the column. Centrifuge for <strong>1 minute at 8,000 x g</strong>. <strong>Discard the flow-through</strong> and replace the column to the collection tube.</p></li>
+<li><p>Add <strong>600 µL of Buffer NBVW</strong> to the column. Centrifuge for <strong>1 minute at 8,000 x g</strong>. <strong>Discard the flow-through</strong> and return the column to the collection tube.</p></li>
+</ol>
+
+<blockquote>
+  <p><em><strong>Note:</strong> The volume of Buffers NBV and NBVW used in the wash steps should remain consistent, regardless of the initial sample volume.</em></p>
+</blockquote>
+
+<ol start="3">
+<li>Add <strong>300 µL of Buffer NBVW</strong> to the column. Centrifuge for <strong>1 minute at 8,000 x g</strong>. <strong>Discard the flow-through</strong> and return the column to the collection tube.</li>
+</ol>
+
+<hr />
+
+<h4>Step 7 — Dry Silica Membrane</h4>
+
+<p><code>🔶 Centrifuge the column for an additional 2 minutes at 8,000 x g</code> to ensure the column membrane is <strong>completely dry</strong>. Discard any flow-through that collects.</p>
+
+<hr />
+
+<h4>Step 8 — Elute DNA</h4>
+
+<p><code>🔶 Place the NZYSpin Bacterial/Viral column into a clean RNase-free microcentrifuge tube.</code></p>
+
+<p>Add <strong>35–50 µL of RNase-free water</strong> directly onto the column membrane.</p>
+
+<blockquote>
+  <p><em>(Final elution volume: 35–50 µL as specified in the practice protocol)</em></p>
+</blockquote>
+
+<p><code>🔶 To enhance elution efficiency, consider pre-warming the water to 65–70 °C.</code></p>
+
+<p><code>🔶 Allow the column to incubate with the water at room temperature for 2–5 minutes.</code></p>
+
+<p>Centrifuge for <strong>1 min at 8,000 x g</strong> to collect the eluted DNA.</p>
+
+<p><code>🔶 Store the eluted DNA at -20 °C for short-term and at -70 °C for long-term.</code></p>
+
+<hr />
+
+<hr />
+
+<h2>PART C — Zymo Kit (Microalgae)</h2>
+
+<h3><em>Quick-DNA™ Fungal/Bacterial Miniprep Kit — D6005</em></h3>
+
+<blockquote>
+  <p>⚠️ <strong>Start microalgae extractions only after all bacterial extractions are finalized.</strong></p>
+</blockquote>
+
+<hr />
+
+<h3>C.1 — Kit Components</h3>
+
+<table>
+<thead>
+<tr>
+  <th>Component</th>
+  <th>D6005 (50 Preps.)</th>
+  <th>Storage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>ZR BashingBead™ Lysis Tubes (0.1 &amp; 0.5 mm)</td>
+  <td>50</td>
+  <td>Room Temp.</td>
+</tr>
+<tr>
+  <td>BashingBead™ Buffer</td>
+  <td>40 mL</td>
+  <td>Room Temp.</td>
+</tr>
+<tr>
+  <td>Genomic Lysis Buffer</td>
+  <td>100 mL</td>
+  <td>Room Temp.</td>
+</tr>
+<tr>
+  <td>DNA Pre-Wash Buffer</td>
+  <td>15 mL</td>
+  <td>Room Temp.</td>
+</tr>
+<tr>
+  <td>g-DNA Wash Buffer</td>
+  <td>50 mL</td>
+  <td>Room Temp.</td>
+</tr>
+<tr>
+  <td>DNA Elution Buffer</td>
+  <td>10 mL</td>
+  <td>Room Temp.</td>
+</tr>
+<tr>
+  <td>Zymo-Spin™ III-F Filters</td>
+  <td>50</td>
+  <td>Room Temp.</td>
+</tr>
+<tr>
+  <td>Zymo-Spin™ IICR Columns</td>
+  <td>50</td>
+  <td>Room Temp.</td>
+</tr>
+<tr>
+  <td>Collection Tubes</td>
+  <td>150</td>
+  <td>Room Temp.</td>
+</tr>
+<tr>
+  <td>Instruction Manual</td>
+  <td>1</td>
+  <td>—</td>
+</tr>
+</tbody>
+</table>
+
+<blockquote>
+  <p>¹ For optimal performance, add beta-mercaptoethanol to 0.5% (v/v) i.e., 500 µl per 100 ml.
+  ² A precipitate may have formed in the <strong>DNA Pre-Wash Buffer</strong> during shipping. To completely resuspend the buffer, incubate the bottle at <strong>30–37 °C for 30 minutes</strong> and mix by inversion. <strong>DO NOT MICROWAVE.</strong>
+  ³ The <strong>DNA Elution Buffer</strong> contains 10 mM Tris-HCl, pH 8.5, 0.1 mM EDTA. If required, pure water can also be used to elute the DNA.</p>
+</blockquote>
+
+<hr />
+
+<h3>C.2 — Recommendations Before Starting</h3>
+
+<ul>
+<li>Some reagents included with this kit are irritants. <strong>Wear protective gloves and eye protection.</strong></li>
+<li><code>🔶 This product should only be used by trained professionals.</code></li>
+<li>Follow the safety guidelines and rules enacted by your research institution or facility.</li>
+</ul>
+
+<hr />
+
+<h3>C.3 — Procedures Before Starting</h3>
+
+<h4>(I) Buffer Preparation</h4>
+
+<p><code>🔶 For optimal performance, add ~100% beta-mercaptoethanol (user supplied) to the Genomic Lysis Buffer to a final dilution of 0.5% (v/v) i.e., 500 µl per 100 ml.</code></p>
+
+<hr />
+
+<h3>C.4 — Protocol</h3>
+
+<h4>(II) DNA Purification</h4>
+
+<hr />
+
+<h4>Step 1 — Sample Loading into Lysis Tube</h4>
+
+<blockquote>
+  <p><em>After pretreatment (lysozyme + Proteinase K), proceed as follows:</em></p>
+</blockquote>
+
+<p>Add <strong>50–100 mg (wet weight)</strong> fungal or bacterial cells¹ that have been resuspended in <strong>up to 200 µL of water or isotonic buffer (e.g., PBS)</strong> to a <strong>ZR BashingBead™ Lysis Tube (0.1 mm &amp; 0.5 mm)</strong>.</p>
+
+<p><code>🔶 Add 750 µL BashingBead™ Buffer to the tube.</code></p>
+
+<p><code>🔶 Cap tube tightly to prevent leakage.</code></p>
+
+<blockquote>
+  <p>¹ This equates to approximately 10⁹ bacterial cells and 10⁸ yeast cells.</p>
+</blockquote>
+
+<hr />
+
+<h4>Step 2 — Bead Beating (Mechanical Lysis)</h4>
+
+<blockquote>
+  <p><em>For algae extractions, the lysis step is:</em>
+  <code>🔶 1 min vortex → 10 min sonication → final 1 min vortex</code>
+  <em>(as specified in the practice protocol)</em></p>
+</blockquote>
+
+<p>Secure ZR BashingBead™ Lysis Tube (0.1 &amp; 0.5 mm) in a bead beater fitted with a <strong>2 mL tube holder assembly</strong> and process using optimized bead beating conditions (speed and time) for your device.</p>
+
+<blockquote>
+  <p><em>Recommended: Bead beat at max speed for 40 minutes using the Vortex Genie® 2 (S5001) with the Horizontal Microtube Adapter (S5001-7). See Optimized Lysis Protocols for Bead-Beating for additional lysis protocols.</em></p>
+</blockquote>
+
+<blockquote>
+  <p><em>Optional Stopping Point: Samples can be stored after Step 2 at -80°C.</em></p>
+</blockquote>
+
+<hr />
+
+<h4>Step 3 — Centrifuge Lysis Tube</h4>
+
+<p>Centrifuge the ZR BashingBead™ Lysis Tube (0.1 &amp; 0.5 mm) in a microcentrifuge at <strong>≥ 10,000 x g for 1 minute</strong>.</p>
+
+<hr />
+
+<h4>Step 4 — Filter Lysate</h4>
+
+<p><code>🔶 Transfer up to 400 µL supernatant</code> to a <strong>Zymo-Spin™ III-F Filter</strong> in a <strong>Collection Tube</strong> and centrifuge at <strong>8,000 x g for 1 minute</strong>.</p>
+
+<blockquote>
+  <p>⚠️ <strong>Ensure none of the debris is transferred to the Zymo-Spin™ III-F Filter.</strong></p>
+</blockquote>
+
+<hr />
+
+<h4>Step 5 — Add Genomic Lysis Buffer</h4>
+
+<p><code>🔶 Add 1,200 µL of Genomic Lysis Buffer</code> to the <strong>filtrate in the Collection Tube from Step 4</strong>.</p>
+
+<hr />
+
+<h4>Step 6 — First Column Binding</h4>
+
+<p>Transfer <strong>800 µL</strong> of the mixture from Step 5 to a <strong>Zymo-Spin™ IICR Column</strong>³ in a <strong>Collection Tube</strong> and centrifuge at <strong>≥ 10,000 x g for 1 minute</strong>.</p>
+
+<blockquote>
+  <p>³ The Zymo-Spin™ IICR Column has a maximum capacity of 800 µl.</p>
+</blockquote>
+
+<hr />
+
+<h4>Step 7 — Repeat Column Binding</h4>
+
+<p><code>🔶 Discard the flow-through from the Collection Tube and repeat Step 6.</code></p>
+
+<blockquote>
+  <p><em>(Load the remaining mixture from Step 5)</em></p>
+</blockquote>
+
+<hr />
+
+<h4>Step 8 — Pre-Wash</h4>
+
+<p>Add <strong>200 µL DNA Pre-Wash Buffer</strong> to the Zymo-Spin™ IICR Column in a <strong>new Collection Tube</strong> and centrifuge at <strong>≥ 10,000 x g for 1 minute</strong>.</p>
+
+<hr />
+
+<h4>Step 9 — Wash</h4>
+
+<p>Add <strong>500 µL g-DNA Wash Buffer</strong> to the Zymo-Spin™ IICR Column and centrifuge at <strong>≥ 10,000 x g for 1 minute</strong>.</p>
+
+<hr />
+
+<h4>Step 10 — Elute DNA</h4>
+
+<p><code>🔶 Transfer the Zymo-Spin™ IICR Column to a clean 1.5 mL microcentrifuge tube.</code></p>
+
+<p>Add <strong>35–50 µL DNA Elution Buffer</strong> directly to the column matrix.</p>
+
+<blockquote>
+  <p><em>(Final elution volume: 35–50 µL as specified in the practice protocol)</em></p>
+</blockquote>
+
+<p><code>🔶 Allow the DNA Elution Buffer to hydrate the matrix for 5 minutes at room temperature before centrifugation.</code></p>
+
+<p>Centrifuge at <strong>≥ 10,000 x g for 30 seconds</strong> to elute the DNA.</p>
+
+<p><strong>Ultra-pure DNA is now ready for use in your experiments.</strong></p>
+
+<hr />
+
+<hr />
+
+<h2>PART D — Post-Extraction: Quantification and Gel Electrophoresis</h2>
+
+<blockquote>
+  <p><em>Once all extractions (bacteria + microalgae) are concluded.</em></p>
+</blockquote>
+
+<hr />
+
+<h3>D.1 — Nanodrop Quantification</h3>
+
+<ul>
+<li>Switch on the machine and clean the pedestal and the other measuring end with paper soaked with <strong>dH₂O</strong>.</li>
+<li>Apply <strong>2 µL of the buffer or solution used for DNA elution</strong>. <strong>Calibrate.</strong></li>
+<li><code>🔶 Then clean the pedestal and measuring tip again</code> and apply in a serial way your extractions and measure the concentrations.</li>
+<li><code>🔶 Note down ng/mL value and the quality indicators, 260/280 nm and 260/230 nm values, for each extract.</code></li>
+</ul>
+
+<hr />
+
+<h3>D.2 — Casting the Gel <em>(One gel for three groups)</em></h3>
+
+<ul>
+<li>Weigh <strong>0.5 g of agarose</strong> or use a prepared pellet and dissolve in <strong>100 mL 1x TAE buffer</strong> in an Erlenmeyer flask.</li>
+<li>Heat carefully and slowly in a microwave with shaking every <strong>10 to 20 seconds</strong>.</li>
+<li><code>🔶 Once the agarose is completely and homogeneously dissolved, let it cool down until 40–50 °C (handwarm).</code></li>
+<li><code>🔶 Add 30 µL of SafeView stain</code> and shake carefully.</li>
+<li>Then cast the gel in the sealed frame and set the comb <em>(usually 20 wells, can be a different size)</em>.</li>
+<li>Let the gel solidify in approx. <strong>20–30 min</strong>.</li>
+</ul>
+
+<hr />
+
+<h3>D.3 — Gel Electrophoresis</h3>
+
+<ul>
+<li>Mix <strong>15 µL of sample</strong> (DNA extract) with <strong>5 µL of loading buffer</strong>.</li>
+<li><strong>3 µL of a 1 kb DNA marker</strong> will be used in lateral wells.</li>
+<li><code>🔶 Load all samples into the wells. Note down the loading scheme.</code></li>
+<li>Close the lid of the gel device and connect cables. Run the gel for <strong>30–45 min at 100 V</strong>.</li>
+<li><code>🔶 Visualize using a transilluminator. Extreme cautions with short wave UV light. Only watch the gel using a UV shield.</code></li>
+</ul>
+
+<hr />
+
+<blockquote>
+  <p>🔶 = <strong>Steps that are easy to miss — pay special attention</strong></p>
+</blockquote>
+
+</body>
+</html>
